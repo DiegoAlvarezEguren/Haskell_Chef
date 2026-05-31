@@ -1,0 +1,7 @@
+cradle:
+  stack:
+    - path: "./src"
+      component: "TPChef:lib"
+
+    - path: "./test"
+      component: "TPChef:test:TPChef-test"
